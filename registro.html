@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro de Clientes - Global Import</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="brand"><a href="index.html">Global Import</a></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="registro.html" aria-current="page">Registro</a></li>
+        <li><a href="index.html#contactos">Contactos</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </nav>
+  </header>
+
+  <main class="form-page">
+    <section class="form-section">
+      <div class="section-card">
+        <h2>Registro de Clientes</h2>
+        <p>Completa el formulario para solicitar el servicio de importación con Global Import.</p>
+
+        <form id="registroForm" novalidate>
+          <div class="form-field">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" autocomplete="name" required />
+          </div>
+
+          <div class="form-field">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" autocomplete="email" required />
+          </div>
+
+          <div class="form-field">
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa" autocomplete="organization" required />
+          </div>
+
+          <div class="form-field">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+52 123 456 7890" autocomplete="tel" required />
+          </div>
+
+          <div class="form-field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos tus necesidades" required></textarea>
+          </div>
+
+          <p class="form-error" id="formError"></p>
+          <button type="submit" class="submit-button">Enviar registro</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

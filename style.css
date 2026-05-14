@@ -94,7 +94,14 @@ a {
   display: grid;
   place-items: center;
   padding: 3rem 1.5rem;
-   background-image: url("imagenes/banner.jpg");
+  background-image: url("imagenes/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
   inset: 0;
   background: radial-gradient(circle at center, rgba(15, 30, 57, 0.48), rgba(5, 10, 18, 0.85));
 }
@@ -194,6 +201,69 @@ a {
 
 .footer-card .footer-links a {
   color: var(--accent);
+}
+
+.form-page {
+  padding: 4rem 1.5rem;
+}
+
+.form-section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.form-section form {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.form-field label {
+  color: #d8e1ef;
+  font-weight: 600;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 1rem 1.1rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(15, 26, 42, 0.68);
+  color: var(--text);
+  outline: none;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: var(--accent-strong);
+  box-shadow: 0 0 0 3px rgba(126, 155, 189, 0.12);
+}
+
+.form-error {
+  margin: 0;
+  color: #ff8b8b;
+  min-height: 1.4rem;
+}
+
+.submit-button {
+  padding: 1rem 1.4rem;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #6c88b8, #92b6e0);
+  color: #091121;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.submit-button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
 }
 
 @media (max-width: 900px) {
